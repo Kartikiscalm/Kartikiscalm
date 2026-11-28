@@ -2,7 +2,7 @@
 
 <h2 align="center">About Me</h2>
 <p align="center">
-  Hi, I'm <b>Kartik Jayant</b> — a Sophomore pursuing B.Tech in Artificial Intelligence and Data Science at <b>IIT Jodhpur</b>.<br>
+  Hi, I'm <b>Kartik Jayant</b> — a Sophomore pursuing B.Tech in Artificial Intelligence and Data Science <b></b>.<br>
   Passionate about building, learning, and exploring the AI technologies shaping the future.
 </p>
 
